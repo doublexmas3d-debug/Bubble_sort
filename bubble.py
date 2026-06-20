@@ -1,5 +1,4 @@
 #bubble sort algorithm
-#Exttremely inefficient 
 import random
 list = [random.randint(1, 100) for i in range(1000)]
 for _ in range(len(list) - 1) :
@@ -12,7 +11,7 @@ for _ in range(len(list) - 1) :
             temp = 0   
             sorted_check = False
             
-
+        #Checking for sorted
         if sorted_check:
             print("sorted ! ")
             print(list)
